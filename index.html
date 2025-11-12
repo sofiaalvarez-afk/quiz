@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz programación 3</title>
+  <meta name="author" content="Sofía Álvarez">
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="javascript/app.js"></script>
+</head>
+<body>
+  <header class="container">
+    <h1>Quiz 3 – </h1>
+    <p class="subtitle"> Tabla dinámica · Filtro por selección</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <label for="animeSelect" class="label">Selecciona un título:</label>
+      <select id="animeSelect" class="select" aria-label="Selecciona un anime">
+        <option value="all">— Mostrar todos —</option>
+      </select>
+      <div id="status" class="status" role="status" aria-live="polite">Cargando datos…</div>
+    </section>
+
+    <section class="card">
+      <h2 class="h2">Resultados</h2>
+      <div class="table-wrapper">
+        <table id="animeTable">
+          <thead>
+            <tr>
+              <th>Título en inglés</th>
+              <th>Título en japonés</th>
+              <th>Imagen</th>
+              <th>Número de episodios</th>
+              <th>Duración</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>Hecho para estudiante de 3.º semestre de Ing. de Sistemas · Jikan API v4.</small>
+  </footer>
+</body>
+</html>
